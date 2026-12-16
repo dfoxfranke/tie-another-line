@@ -1,0 +1,144 @@
+%abc-2.1
+%%pagewidth 21cm
+%%pageheight 29.7cm
+%%leftmargin 1.1cm
+%%rightmargin 1.1cm
+%%topmargin 1.2cm
+%%botmargin 1.15cm
+%%headerfont Helvetica 8
+%%header "-T I E    A N O T H E R    L I N E\t\tL E A D    S H E E T      /      $P"
+%%titlefont Times-Bold 27
+%%subtitlefont Times-Italic 15
+%%composerfont Times-Roman 11
+%%textfont Helvetica-Bold 13
+%%gchordfont Helvetica-Bold 14
+%%vocalfont Times-Roman 15
+%%vocalspace 8
+%%staffsep 66
+%%textspace 12
+%%stretchlast 1
+%%splittune 1
+%%keywarn 0
+%%scale 0.64
+X:1
+T:Tie Another Line
+T:A celebration of technical debt
+C:Daniel Fox Franke and GPT-6.3 Astra
+C:From traditional melodies "Mrs. Holt" and "The Miller of Dee"
+M:6/8
+L:1/8
+Q:3/8=110
+K:D
+%%text Verses 1–4
+F | "D"D2 A, D2 E | "Bm"F2 B "D/F#"A2 F | "G"G2 F "D"(FE) D | "A7"E3-E z
+w: 1.~I went to bor-row on my house; The law-yer spoke _ my name. _
+w: 2.~I had a plan to set things right, But not a coin _ to spare; _
+w: 3.~I made a seal that none could forge And taught the wires _ to bear _
+w: 4.~At first we had a doz-en shops, And then a thou-_ sand more; _
+F | "D"D2 A, "Bm"D2 E | "D/F#"F2 B "D"A2 F | "Em7"G2 F "A7"F2 E | "D"D3-D z
+w: 1.~He asked the man to bind the risk, And back the an-swer came. _
+w: 2.~So took that bank for all I pleased, And bought a desk and chair. _
+w: 3.~A pledge as good a-cross the sea As if the man were there. _
+w: 4.~A shop that nev-er shut its doors Had nei-ther roof nor floor. _
+F | "D"A2 A "A"A2 F | "Bm"B2 A "D"A2 F | "G"G2 F "D"(FE) D | "A7"E3-E z
+w: 1.~The fel-low nev-er asked for proof Of an-y-thing _ he'd heard; _
+w: 2.~I thought I'd make the front page news; I looked for days _ on end. _
+w: 3.~The man who used to send a clerk A hun-dred miles _ or more _
+w: 4.~We made it cheap to send a cent, And soon the pen-_ nies flew; _
+F | "Bm"D2 A, "D"D2 E | "D/F#"F2 B A2 F | "Em7"G2 F "A"F2 E | "D"D3-D z
+w: 1.~A dec-ade's wag-es on the strength Of some-one's spo-ken word. _
+w: 2.~But com-merce scarce-ly missed a beat, With mon-ey still to lend. _
+w: 3.~Could deal with folk he'd nev-er met And nev-er leave his door. _
+w: 4.~Men sold the things they'd thrown a-way To folk they nev-er knew. _
+%%text Refrain
+[K:Dm] A, | "Dm"D2 D "A"^C2 A, | "Bb"F2 F "C"E2 G | "Gm"(F3/2E/)D "A7"E2 ^C | "Dm"D3-D z
+w: The world is made of chew-ing gum; The globe's _ held fast with twine. _
+A, | "Dm"D2 D "A"^C2 A, | "F"F2 F "C"E2 G | "Bb"(F3/2E/)D "A7"E2 ^C | "Dm"D3-D z
+w: And ev-ery time a knot gives way, They tie _ an-oth-er line. _
+%%text Chorus endings 1–4
+(F/G/) | "F"A2 A "Dm"A2 F | "Gm"G2 G "C"G2 A | "Dm"F2 E "Gm"D2 G | "Bb"(F3 "A7"E2)
+w: 1.~I _ would-n't trust the likes of them To run a cor-ner store; _
+w: 2.~The _ mon-ey bought the means to make A bet-ter lock and key; _
+w: 3.~I _ had the fig-ures on my side, The proof was plain to see; _
+w: 4.~I'd _ built a bridge to bear the weight Of all the traf-fic then; _
+A, | "Dm"D2 D "A"^C2 A, | "Bb"F2 F "C"E2 G | "Gm"(F3/2E/)D "A7"E2 ^C | "Dm"D3-D z
+w: 1.~And there they were with half the world And keys _ to ev-ery door. _
+w: 2.~And nev-er more would hon-est folk Be robbed _ by ones like me. _
+w: 3.~The old men had their scraps of string, The fu-_ ture lay with me. _
+w: 4.~But when they found how well it worked, For ev-_ ery cart came ten. _
+%%newpage
+%%scale 0.69
+%%staffsep 79
+%%text Verses 5–6
+[K:D] F | "Bm"D2 A, "D"D2 E | "G"F2 B "D"A2 F | "Em"G2 F "D/F#"(FE) D | "A7/G"E3-"A"E z
+w: 5.~A man who ran a cot-ton mill Had lost his ac-_ cess key; _
+w: 6.~I meant to take the patch-es off As soon as things _ got slow; _
+%%vskip 14
+F | "Bm"D2 A, "D"D2 E | "Bm"F2 B "D/F#"A2 F | "Em"G2 F "A"F2 E | "D"D3-D z
+w: 5.~The wag-es of five hun-dred men Were locked a-way with me. _
+w: 6.~But ev-ery patch I'd put in place Had let the busi-ness grow. _
+%%vskip 14
+F | "D/F#"A2 A "A"A2 F | "G"B2 A "D"A2 F | "Em"G2 F "Bm7"(FE) D | "A7"E3-E z
+w: 5.~I knew a way to change the rules, But that would take _ till May; _
+w: 6.~One day we lost a for-tune, too, to some young buc-_ ca-neer. _
+%%vskip 14
+F | "D"D2 A, "G"D2 E | "Bm"F2 B "D"A2 F | "G"G2 F "A7"F2 E | "D"D3-D z
+w: 5.~And so I broke the rules my-self To get the men their pay. _
+w: 6.~We put it in the books and found It still a splen-did year. _
+%%vskip 14
+%%text Refrain
+[K:Dm] A, | "Dm"D2 D "A"^C2 A, | "Bb"F2 F "C"E2 G | "Gm"(F3/2E/)D "A7"E2 ^C | "Dm"D3-D z
+w: The world is made of chew-ing gum; The globe's _ held fast with twine. _
+%%vskip 14
+A, | "Bb"D2 D "A7"^C2 A, | "Dm"F2 F "C"E2 G | "Gm"(F3/2E/)D "A"E2 ^C | "Dm"D3-D z
+w: And ev-ery time a knot gives way, I tie _ an-oth-er line. _
+%%vskip 14
+%%text Chorus endings 5–6
+(F/G/) | "F"A2 A "Dm"A2 F | "Gm"G2 G "C"G2 A | "Dm"F2 E "Gm"D2 G | "Bb"(F3 "A"E2)
+w: 5.~I _ took a man at his own word And let the mon-ey go; _
+w: 6.~I _ used to curse the man who'd left A tan-gle in my way; _
+%%vskip 14
+A, | "Dm"D2 D "A"^C2 A, | "Bb"F2 F "C"E2 G | "Gm"(F3/2E/)D "A7"E2 ^C | "Dm"D3-D z
+w: 5.~The men went home with what they'd earned, And no _ one cared to know. _
+w: 6.~But now I know what he'd been told: It had _ to work that day. _
+%%newpage
+%%scale 0.69
+%%staffsep 70
+%%text Verses 7–9
+[K:D] F | "D"D2 A, D2 E | "Bm"F2 B "D"A2 F | "G"G2 F "D"(FE) D | "A7"E3-E z
+w: 7.~We taught the stones to think and speak And sent them out _ to trade; _
+w: 8.~We bade a new ma-chine ship freight; It bought a ship _ in-stead! _
+w: 9.~A young man came to see me once And showed me what _ he'd found; _
+%%vskip 8
+F | "D"D2 A, D2 E | "Bm"F2 B "D"A2 F | "Em"G2 F "A7"F2 E | "D"D3-D z
+w: 7.~Be-fore a man could eat his lunch A mil-lion deals were made. _
+w: 8.~We sold the ship and booked the loss; We still came out a-head. _
+w: 9.~He said the whole af-fair was built On ver-y shak-y ground. _
+%%vskip 8
+F | "D"A2 A "A"A2 F | "Bm"B2 A "D"A2 F | "Em7"G2 F "D"(FE) D | "A7"E3-E z
+w: 7.~My seals could tell me who had signed, But not what moved _ the pen; _
+w: 8.~For ev-ery fool-ish deal they made, A thou-sand more _ went right; _
+w: 9.~He seemed a shift-y sort of lad, With lit-tle cash _ to spare; _
+%%vskip 8
+F | "D"D2 A, D2 E | "Bm"F2 B "D/F#"A2 F | "Em7"G2 F "A"F2 E | "D"D3-D z
+w: 7.~And who would vouch for minds we'd made That weren't the minds of men? _
+w: 8.~And work that used to take a week Was done be-fore first light. _
+w: 9.~But sound his scheme, I wrote a check To buy his desk and chair. _
+%%vskip 8
+%%text Refrain
+[K:Dm] A, | "Dm"D2 D "A7"^C2 A, | "Bb"F2 "C"F E2 G | "Gm"(F3/2E/)D "A7"E2 ^C | "Dm"D3-D z
+w: The world is made of chew-ing gum; The globe's _ held fast with twine. _
+%%vskip 8
+A, | "Dm"D2 D "A7"^C2 A, | "F"F2 F "C"E2 G | "Bb"(F3/2E/)D "A""^(A7 in 8)"E2 ^C | "Dm"D3-D z
+w: And ev-ery time a knot gives way, We tie _ an-oth-er line. _
+%%vskip 8
+%%text Chorus endings 7–9
+(F/G/) | "F"A2 A "Dm"A2 F | "Gm"G2 G "C"G2 A | "Dm"F2 E "Gm"D2 G | "Bb"(F3 "A7"E2)
+w: 7.~We _ made a thing to do our work And thought we'd soon be through; _
+w: 8.~There's _ al-ways some-thing go-ing wrong, There's al-ways much to do; _
+w: 9.~I'll _ nev-er see the things they build From what we leave be-hind; _
+%%vskip 8
+A, | "Dm"D2 D "A"^C2 A, | "Gm"F2 F "C"E2 G | "Gm"(F3/2E/)D "A7"E2 ^C | "Dm"D3-D z |]
+w: 7.~And now we've got a world of work We nev-_ er thought to do. _
+w: 8.~But most of what we built last year Is there _ to build on, too. _
+w: 9.~I'll leave a lit-tle on the spool For young-_ er hands to find. _
