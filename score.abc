@@ -1,0 +1,864 @@
+%abc-2.1
+%%pagewidth 21cm
+%%pageheight 29.7cm
+%%leftmargin 1.45cm
+%%rightmargin 1.45cm
+%%topmargin 1.2cm
+%%botmargin 1.15cm
+%%headerfont Helvetica 8
+%%header "-T I E    A N O T H E R    L I N E\t\tF U L L    S C O R E      /      $P"
+%%titlefont Times-Bold 31
+%%subtitlefont Times-Italic 16
+%%composerfont Times-Roman 12
+%%voicefont Helvetica 12
+%%vocalfont Times-Roman 15
+%%annotationfont Helvetica-Bold 12
+%%measurefont Helvetica 10
+%%measurenb 0
+%%autoclef 0
+%%scale 0.81
+%%staffsep 40
+%%sysstaffsep 32
+%%stretchlast 1
+%%vocalspace 7
+%%splittune 1
+%%keywarn 0
+X:1
+T:Tie Another Line
+T:A celebration of technical debt
+C:Daniel Fox Franke and GPT-6.3 Astra
+C:From traditional melodies "Mrs. Holt" and "The Miller of Dee"
+M:6/8
+L:1/8
+Q:3/8=110
+%%score 1 [2 3 4]
+V:1 clef=treble name="Voice" sname="Vo."
+V:2 clef=treble name="Fiddle" sname="Fd."
+V:3 clef=treble-8 name="Guitar" sname="Gt."
+V:4 clef=bass name="Cello" sname="Vc."
+K:D
+% Prelude  ·  m. 1
+V:1
+%%MIDI program 71
+"^Prelude" z6 | z6 | z6 | z6 |
+V:2
+%%MIDI program 40
+z6 | z6 | !p!g(ed) e(cd) | a2 g (f/e/d)A |
+V:3
+%%MIDI program 25
+z6 | !mp!ged ecd | [D,d]AG [A,e]Ac | [D,d]AD FAd |
+V:4
+%%MIDI program 42
+!mp!G,E,D, E,C,D, | D,3 A,,2 F,, | D,,2 A,, A,,2 E, | D,2 E, F,2 E, |
+V:1
+z6 | z6 | z6 | z3 z2 F ||
+w: I
+V:2
+!mf!(d/e/f2) a(gf) | (e/f/g)(f/e/) d(cB) | (A/c/e2) g(e/c/)A | [Ad]3 A2 z ||
+V:3
+[D,f]A(d/e/) f(dA) | [G,B]DB [B,d]BG | [A,c]EA [G,e]cA | [F,d]A,D [D,A]2 z ||
+V:4
+D,2 A,, B,,2 A,, | G,,2 A,, B,,2 G,, | A,,2 B,, C,2 A,, | D,,3 D,2 z ||
+%%vskip 29
+%%textfont Helvetica-Bold 12
+%%text P E R F O R M A N C E
+%%textfont Times-Roman 14
+%%text Sing plainly, in two. Let the long notes carry the words while the instruments answer.
+%%text Tune the guitar to drop D (D A D G B E). Let the open strings ring across the picked figures.
+%%text Play the cello arco, with a light, lifted stroke in the outer verses. Give it the lead in verses 5 and 6.
+%%text Release together before each new verse. The singer takes the F-sharp pickup alone.
+%%vskip 18
+%%textfont Helvetica-Bold 12
+%%text T H E   R E F R A I N
+%%textfont Times-Roman 14
+%%text 1–4    They tie another line.     Keep the bass buoyant and the fiddle replies short.
+%%text 5–6    I tie another line.          Broaden the bow strokes without slowing the pulse.
+%%text 7–9    We tie another line.       Set three pairs of eighths against two beats. Withdraw on the last refrain.
+%%newpage
+%%scale 0.60
+% Verse 1   /   They  ·  m. 9
+V:1
+"^Verse 1   /   They" D2 A, D2 E | F2 B A2 F | G2 F (FE) D | E3-E z F |
+w: went to bor-row on my house; The law-yer spoke _ my name. _ He
+V:2
+z6 | z6 | z6 | !p!(c/e/g2) (f/e/d)c |
+V:3
+!p![D,F]AD [A,F]ED | [B,F]DB [F,A]DF | [G,B]DB [D,A]FD | [A,E]AC E(G/F/)E |
+V:4
+!p!D,,3 A,,2 z | D,,3 F,,2 z | G,,3 D,2 G,, | A,,2 E, C,2 A,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z F |
+w: asked the man to bind the risk, And back the an-swer came. _ The
+V:2
+d2 A (F/G/A)B | (A/B/d)A (f/e/d)A | (G/B/d2) (c/e/g)e | f2 (e/d/) (BA)F |
+V:3
+[D,A]DF [B,d]FD | [F,A]DF [D,d]AF | [G,B]AD [A,c]AE | [D,F]A,D A(d/c/)B |
+V:4
+D,2 C, B,,2 A,, | F,,2 G,, A,,2 F,, | E,,2 G,, A,,2 C, | D,3 D,,2 E,, |
+V:1
+A2 A A2 F | B2 A A2 F | G2 F (FE) D | E3-E z F |
+w: fel-low nev-er asked for proof Of an-y-thing _ he'd heard; _ A
+V:2
+(f/e/d)A (ec)A | (d/c/B)F A2 d | (e/d/B)G (A/B/c)d | (e/g/f/e/)A (c/B/A)G |
+V:3
+[D,d]AF [A,c]EA | [B,d]BF [F,d]AF | [G,d]BG [F,A]DF | [A,c]E(A/B/) c(BA) |
+V:4
+F,,2 D,, C,,2 A,, | B,,2 G,, F,,2 D,, | G,,2 A,, B,,2 G,, | A,,2 B,, C,2 A,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z2 || "^To chorus" z6 | z3 z2 A, ||
+w: dec-ade's wag-es on the strength Of some-one's spo-ken word. _ The
+V:2
+F2 A d2 c | (d/f/a2) (f/e/d)c | B(g/f/e/d/) c2 (B/c/) | [Ad]3 z3 || !mf!g(ed) e(cd) | (A/c/e)g e2 z ||
+V:3
+[B,d]FB [A,d]AF | [D,A]DF [F,d]AF | [E,G]BD [A,E]Ac | [D,f]dA FD2 || [D,A]D [G,d]G [A,A]E | [A,c]EG A2 z ||
+V:4
+B,,2 C, D,2 E, | F,2 D, A,,2 B,, | E,,2 G,, A,,2 C, | D,3 D,,2 z || D,2 A,, G,,2 E,, | A,,2 E, C,2 z ||
+%%newpage
+%%scale 0.52
+% Chorus 1  ·  m. 27
+V:1
+[K:Dm] "^Chorus 1" D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z A, |
+w: world is made of chew-ing gum; The globe's _ held fast with twine. _ And
+V:2
+[K:Dm] !mp!A2 d (e/d/^c)A | B2 d (c/B/G)A | (B/A/G)F (E/G/A)^c | (d/f/a2) (g/f/e)d |
+V:3
+[K:Dm] !p![D,d]AF [A,^c]EA | [B,d]FB [Ce]Gc | [G,B]GD [A,^c]EA | [D,F]A,D F(AG) |
+V:4
+[K:Dm] !p!D,,2 F,, A,,2 ^C, | D,2 B,, C,2 E, | G,,2 B,, A,,2 ^C, | D,2 A,, F,,2 E,, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z (F/G/) |
+w: ev-ery time a knot gives way, They tie _ an-oth-er line. _ I _
+V:2
+z6 | z6 | !mp!d2 (e/f/) (e/^c/A)G | (F/A/d2) f2 e |
+V:3
+[D,F]DA [A,e]^cA | [F,c]FA [Ce]Gc | [B,d]BF [A,^c]GE | [D,d]AF DA,F, |
+V:4
+D,,2 D, ^C,2 A,, | F,,2 A,, C,2 E, | B,,2 G,, A,,2 ^C, | D,2 E, F,2 D, |
+V:1
+A2 A A2 F | G2 G G2 A | F2 E D2 G | (F3 E2) A, |
+w: would-n't trust the likes of them To run a cor-ner store; _ And
+V:2
+c2 (d/e/) (f/e/d)c | (B/d/g2) (e/g/c')g | a2 f (g/f/d)B | d2 B (^c/e/g)e |
+V:3
+[F,A]CF [D,d]AF | [G,B]DG [Cc]EG | [D,d]AF [G,B]GD | [B,F]DB [A,^c]EA |
+V:4
+F,,2 G,, A,,2 F,, | G,,2 B,, C,2 E, | F,2 D, B,,2 G,, | B,,2 G,, A,,2 ^C, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z2 ||
+w: there they were with half the world And keys _ to ev-ery door. _
+V:2
+(f/d/A)F E2 A | (B/c/d)f e2 c | (d/f/a)(g/f/) e(^cA) | [Ad]3 A2 z ||
+V:3
+[D,d]AF [A,e]A^c | [B,f]dB [Ce]Gc | [G,B]GD [A,^c]GE | [D,A]FD [D,F]2 z ||
+V:4
+D,2 F, E,2 ^C, | B,,2 D, C,2 G,, | G,,2 B,, A,,2 ^C, | D,3 D,,2 z ||
+% Turn  ·  m. 43
+V:1
+"^Turn" z6 | z6 | z6 | z3 z2 "^V. 2"^F ||
+w: I
+V:2
+!mp!A2 (d/e/) g2 e | (d/^c/A)G (E/G/A)c | (d/e/g)A (e/g/a)g | e(^cA) A2 z ||
+V:3
+!mp![D,d]AG [A,e]^cA | [G,d]GA [A,^c]EG | [D,d]AG [A,^c]EA | [A,e]^cG [A,E]2 z ||
+V:4
+!mp!D,,2 A,, ^C,2 E, | G,,2 D, A,,2 ^C, | D,2 E, ^C,2 A,, | E,2 D, ^C,2 z ||
+%%newpage
+%%scale 0.60
+% Verse 2   /   They  ·  m. 47
+V:1
+[K:D] "^Verse 2   /   They" D2 A, D2 E | F2 B A2 F | G2 F (FE) D | E3-E z F |
+w: had a plan to set things right, But not a coin _ to spare; _ So
+V:2
+[K:D] z3 !mp!A2 (B/c/) | d2 (e/f/) (e/d/c)A | B2 d A2 B | (c/e/g2) (f/e/d)c |
+V:3
+[K:D] !mp![D,F]AD [A,F]ED | [B,F]DB [F,A]DF | [G,B]DB [D,A]FD | [A,E]AC E(G/F/)E |
+V:4
+[K:D] !mp!D,,2 A,, F,,2 E,, | D,,2 B,, A,,2 F,, | G,,2 B,, D,2 G,, | A,,2 E, C,2 A,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z F |
+w: took that bank for all I pleased, And bought a desk and chair. _ I
+V:2
+z2 A (d/c/B)A | (F/A/d)B A2 F | (G/B/d2) (c/e/g)e | f2 (e/d/) (BA)F |
+V:3
+[D,A]DF [B,d]FD | [F,A]DF [D,d]AF | [G,B]AD [A,c]AE | [D,F]A,D A(d/c/)B |
+V:4
+D,2 C, B,,2 A,, | F,,2 G,, A,,2 F,, | E,,2 G,, A,,2 C, | D,3 D,,2 E,, |
+V:1
+A2 A A2 F | B2 A A2 F | G2 F (FE) D | E3-E z F |
+w: thought I'd make the front page news; I looked for days _ on end. _ But
+V:2
+(f/e/d)A (ec)A | (d/c/B)F A2 d | (e/d/B)G (A/B/c)d | (e/g/f/e/)A (c/B/A)G |
+V:3
+[D,d]AF [A,c]EA | [B,d]BF [F,d]AF | [G,d]BG [F,A]DF | [A,c]E(A/B/) c(BA) |
+V:4
+.D,, A,, D, .A,, E, C, | .B,, D, B,, .A,, F,, D,, | G,,2 A,, B,,2 G,, | A,,2 B,, C,2 A,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z2 || "^To chorus" z6 | z3 z2 A, ||
+w: com-merce scarce-ly missed a beat, With mon-ey still to lend. _ The
+V:2
+F2 A d2 c | (d/f/a2) (f/e/d)c | B(g/f/e/d/) c2 (B/c/) | [Ad]3 z3 || !mf!g(ed) e(cd) | (A/c/e)g e2 z ||
+V:3
+[B,d]FB [A,d]AF | [D,A]DF [F,d]AF | [E,G]BD [A,E]Ac | [D,f]dA FD2 || [D,A]D [G,d]G [A,A]E | [A,c]EG A2 z ||
+V:4
+B,,2 C, D,2 E, | F,2 D, A,,2 B,, | E,,2 G,, A,,2 C, | D,3 D,,2 z || D,2 A,, G,,2 E,, | A,,2 E, C,2 z ||
+%%newpage
+%%scale 0.52
+% Chorus 2  ·  m. 65
+V:1
+[K:Dm] "^Chorus 2" D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z A, |
+w: world is made of chew-ing gum; The globe's _ held fast with twine. _ And
+V:2
+[K:Dm] !mp!A2 d (e/d/^c)A | B2 d (c/B/G)A | (B/A/G)F (E/G/A)^c | (d/f/a2) (g/f/e)d |
+V:3
+[K:Dm] !mp![D,d]AF [A,^c]EA | [B,d]FB [Ce]Gc | [G,B]GD [A,^c]EA | [D,F]A,D F(AG) |
+V:4
+[K:Dm] !mp!D,,2 F,, A,,2 ^C, | D,2 B,, C,2 E, | G,,2 B,, A,,2 ^C, | D,2 A,, F,,2 E,, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z (F/G/) |
+w: ev-ery time a knot gives way, They tie _ an-oth-er line. _ The _
+V:2
+f2 d (^c/e/g)e | (f/e/c)A G2 c | d2 (e/f/) (e/^c/A)G | (F/A/d2) f2 e |
+V:3
+[D,F]DA [A,e]^cA | [F,c]FA [Ce]Gc | [B,d]BF [A,^c]GE | [D,d]AF DA,F, |
+V:4
+D,,2 D, ^C,2 A,, | F,,2 A,, C,2 E, | B,,2 G,, A,,2 ^C, | D,2 E, F,2 D, |
+V:1
+A2 A A2 F | G2 G G2 A | F2 E D2 G | (F3 E2) A, |
+w: mon-ey bought the means to make A bet-ter lock and key; _ And
+V:2
+z6 | z6 | a2 f (g/f/d)B | d2 B (^c/e/g)e |
+V:3
+[F,A]CF [D,d]AF | [G,B]DG [Cc]EG | [D,d]AF [G,B]GD | [B,F]DB [A,^c]EA |
+V:4
+!mf!F,,2 G,, A,,2 F,, | G,,2 B,, C,2 E, | F,2 D, B,,2 G,, | B,,2 G,, A,,2 ^C, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z2 ||
+w: nev-er more would hon-est folk Be robbed _ by ones like me. _
+V:2
+(f/d/A)F E2 A | (B/c/d)f e2 c | (d/f/a)(g/f/) e(^cA) | [Ad]3 A2 z ||
+V:3
+[D,d]AF [A,e]A^c | [B,f]dB [Ce]Gc | [G,B]GD [A,^c]GE | [D,A]FD [D,F]2 z ||
+V:4
+D,2 F, E,2 ^C, | B,,2 D, C,2 G,, | G,,2 B,, A,,2 ^C, | D,3 D,,2 z ||
+% Turn  ·  m. 81
+V:1
+"^Turn" z6 | z6 | z6 | z3 z2 "^V. 3"^F ||
+w: I
+V:2
+!mp!A2 (d/e/) g2 e | (d/^c/A)G (E/G/A)c | (d/e/g)A (e/g/a)g | e(^cA) A2 z ||
+V:3
+!mp![D,d]AG [A,e]^cA | [G,d]GA [A,^c]EG | [D,d]AG [A,^c]EA | [A,e]^cG [A,E]2 z ||
+V:4
+!mp!D,,2 A,, ^C,2 E, | G,,2 D, A,,2 ^C, | D,2 E, ^C,2 A,, | E,2 D, ^C,2 z ||
+%%newpage
+%%scale 0.60
+% Verse 3   /   They  ·  m. 85
+V:1
+[K:D] "^Verse 3   /   They" D2 A, D2 E | F2 B A2 F | G2 F (FE) D | E3-E z F |
+w: made a seal that none could forge And taught the wires _ to bear _ A
+V:2
+[K:D] z3 !mp!A2 (B/c/) | d2 (e/f/) (e/d/c)A | B2 d A2 B | (c/e/g2) (f/e/d)c |
+V:3
+[K:D] z6 | z6 | !mp![G,B]DB [D,A]FD | [A,E]AC E(G/F/)E |
+V:4
+[K:D] !mp!D,,2 A,, F,,2 E,, | D,,2 B,, A,,2 F,, | G,,2 B,, D,2 G,, | A,,2 E, C,2 A,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z F |
+w: pledge as good a-cross the sea As if the man were there. _ The
+V:2
+d2 A (F/G/A)B | (A/B/d)A (f/e/d)A | (G/B/d2) (c/e/g)e | f2 (e/d/) (BA)F |
+V:3
+[D,A]DF [B,d]FD | [F,A]DF [D,d]AF | [G,B]AD [A,c]AE | [D,F]A,D A(d/c/)B |
+V:4
+D,2 C, B,,2 A,, | F,,2 G,, A,,2 F,, | E,,2 G,, A,,2 C, | D,3 D,,2 E,, |
+V:1
+A2 A A2 F | B2 A A2 F | G2 F (FE) D | E3-E z F |
+w: man who used to send a clerk A hun-dred miles _ or more _ Could
+V:2
+z6 | z6 | (e/d/B)G (A/B/c)d | (e/g/f/e/)A (c/B/A)G |
+V:3
+[D,d]AF [A,c]EA | [B,d]BF [F,d]AF | [G,d]BG [F,A]DF | [A,c]E(A/B/) c(BA) |
+V:4
+F,,2 A,, (C,/E,/A,)E, | D,2 B,, A,,2 F,, | G,,2 A,, B,,2 G,, | A,,2 B,, C,2 A,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z2 || "^To chorus" z6 | z3 z2 A, ||
+w: deal with folk he'd nev-er met And nev-er leave his door. _ The
+V:2
+F2 A d2 c | (d/f/a2) (f/e/d)c | B(g/f/e/d/) c2 (B/c/) | [Ad]3 z3 || !mf!g(ed) e(cd) | (A/c/e)g e2 z ||
+V:3
+[B,d]FB [A,d]AF | [D,A]DF [F,d]AF | [E,G]BD [A,E]Ac | [D,f]dA FD2 || [D,A]D [G,d]G [A,A]E | [A,c]EG A2 z ||
+V:4
+B,,2 C, D,2 E, | F,2 D, A,,2 B,, | E,,2 G,, A,,2 C, | D,3 D,,2 z || D,2 A,, G,,2 E,, | A,,2 E, C,2 z ||
+%%newpage
+%%scale 0.52
+% Chorus 3  ·  m. 103
+V:1
+[K:Dm] "^Chorus 3" D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z A, |
+w: world is made of chew-ing gum; The globe's _ held fast with twine. _ And
+V:2
+[K:Dm] !mp!A2 d (e/d/^c)A | B2 d (c/B/G)A | (B/A/G)F (E/G/A)^c | (d/f/a2) (g/f/e)d |
+V:3
+[K:Dm] !mp![D,d]AF [A,^c]EA | [B,d]FB [Ce]Gc | [G,B]GD [A,^c]EA | [D,F]A,D F(AG) |
+V:4
+[K:Dm] !mp!D,,2 F,, A,,2 ^C, | D,2 B,, C,2 E, | G,,2 B,, A,,2 ^C, | D,2 A,, F,,2 E,, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z (F/G/) |
+w: ev-ery time a knot gives way, They tie _ an-oth-er line. _ I _
+V:2
+f2 d (^c/e/g)e | (f/e/c)A G2 c | d2 (e/f/) (e/^c/A)G | (F/A/d2) f2 e |
+V:3
+[D,F]DA [A,e]^cA | [F,c]FA [Ce]Gc | [B,d]BF [A,^c]GE | [D,d]AF DA,F, |
+V:4
+D,,2 D, ^C,2 A,, | F,,2 A,, C,2 E, | B,,2 G,, A,,2 ^C, | D,2 E, F,2 D, |
+V:1
+A2 A A2 F | G2 G G2 A | F2 E D2 G | (F3 E2) A, |
+w: had the fig-ures on my side, The proof was plain to see; _ The
+V:2
+c2 (d/e/) (f/e/d)c | (B/d/g2) (e/g/c')g | a2 f (g/f/d)B | d2 B (^c/e/g)e |
+V:3
+[F,A]CF [D,d]AF | [G,B]DG [Cc]EG | [D,d]AF [G,B]GD | [B,F]DB [A,^c]EA |
+V:4
+F,,2 G,, A,,2 F,, | G,,2 B,, C,2 E, | F,2 D, B,,2 G,, | B,,2 G,, A,,2 ^C, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z2 ||
+w: old men had their scraps of string, The fu-_ ture lay with me. _
+V:2
+!p!(d2 f) (e2 ^c) | (d2 B) (G2 E) | (d/f/a)(g/f/) e(^cA) | [Ad]3 A2 z ||
+V:3
+[D,d]AF [A,e]A^c | [B,f]dB [Ce]Gc | [G,B]GD [A,^c]GE | [D,A]FD [D,F]2 z ||
+V:4
+D,2 F, E,2 ^C, | B,,2 D, C,2 G,, | G,,2 B,, A,,2 ^C, | D,3 D,,2 z ||
+% Turn  ·  m. 119
+V:1
+"^Turn" z6 | z6 | z6 | z3 z2 "^V. 4"^F ||
+w: At
+V:2
+!mp!A2 (d/e/) g2 e | (d/^c/A)G (E/G/A)c | (d/e/g)A (e/g/a)g | e(^cA) A2 z ||
+V:3
+!mp![D,d]AG [A,e]^cA | [G,d]GA [A,^c]EG | [D,d]AG [A,^c]EA | [A,e]^cG [A,E]2 z ||
+V:4
+!mp!D,,2 A,, ^C,2 E, | G,,2 D, A,,2 ^C, | D,2 E, ^C,2 A,, | E,2 D, ^C,2 z ||
+%%newpage
+%%scale 0.60
+% Verse 4   /   They  ·  m. 123
+V:1
+[K:D] "^Verse 4   /   They" D2 A, D2 E | F2 B A2 F | G2 F (FE) D | E3-E z F |
+w: first we had a doz-en shops, And then a thou-_ sand more; _ A
+V:2
+[K:D] !mf!(F/A/d)A (d/e/f)a | b2 (a/g/) f(dA) | B2 d A2 B | (c/e/g2) (f/e/d)c |
+V:3
+[K:D] !mf![D,F]AD [A,F]ED | [B,F]DB [F,A]DF | [G,B]DB [D,A]FD | [A,E]AC E(G/F/)E |
+V:4
+[K:D] !mf!D,,2 A,, F,,2 E,, | D,,2 B,, A,,2 F,, | G,,2 B,, D,2 G,, | A,,2 E, C,2 A,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z F |
+w: shop that nev-er shut its doors Had nei-ther roof nor floor. _ We
+V:2
+d2 A (F/G/A)B | (A/B/d)A (f/e/d)A | (G/B/d2) (c/e/g)e | f2 (e/d/) (BA)F |
+V:3
+[D,A]DF [B,d]FD | [F,A]DF [D,d]AF | [G,B]AD [A,c]AE | [D,F]A,D A(d/c/)B |
+V:4
+D,2 C, B,,2 A,, | F,,2 G,, A,,2 F,, | E,,2 G,, A,,2 C, | D,3 D,,2 E,, |
+V:1
+A2 A A2 F | B2 A A2 F | G2 F (FE) D | E3-E z F |
+w: made it cheap to send a cent, And soon the pen-_ nies flew; _ Men
+V:2
+(f/e/d)A (ec)A | (d/c/B)F A2 d | (e/d/B)G (A/B/c)d | (e/g/f/e/)A (c/B/A)G |
+V:3
+[D,d]AF [A,c]EA | [B,d]BF [F,d]AF | [G,d]BG [F,A]DF | [A,c]E(A/B/) c(BA) |
+V:4
+F,,2 D,, C,,2 A,, | B,,2 G,, F,,2 D,, | G,,2 A,, B,,2 G,, | A,,2 B,, C,2 A,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z2 || "^To chorus" z6 | z3 z2 A, ||
+w: sold the things they'd thrown a-way To folk they nev-er knew. _ The
+V:2
+F2 A d2 c | (d/f/a2) (f/e/d)c | B(g/f/e/d/) c2 (B/c/) | [Ad]3 z3 || !mf!g(ed) e(cd) | (A/c/e)g e2 z ||
+V:3
+[B,d]FB [A,d]AF | [D,A]DF [F,d]AF | [E,G]BD [A,E]Ac | [D,f]dA FD2 || [D,A]D [G,d]G [A,A]E | [A,c]EG A2 z ||
+V:4
+B,,2 C, D,2 E, | F,2 D, A,,2 B,, | E,,2 G,, A,,2 C, | D,3 D,,2 z || D,2 A,, G,,2 E,, | A,,2 E, C,2 z ||
+%%newpage
+%%scale 0.52
+% Chorus 4  ·  m. 141
+V:1
+[K:Dm] "^Chorus 4" D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z A, |
+w: world is made of chew-ing gum; The globe's _ held fast with twine. _ And
+V:2
+[K:Dm] !mp!A2 d (e/d/^c)A | B2 d (c/B/G)A | (B/A/G)F (E/G/A)^c | (d/f/a2) (g/f/e)d |
+V:3
+[K:Dm] !mf![D,d]AF [A,^c]EA | [B,d]FB [Ce]Gc | [G,B]GD [A,^c]EA | [D,F]A,D F(AG) |
+V:4
+[K:Dm] !mf!D,,2 F,, A,,2 ^C, | D,2 B,, C,2 E, | G,,2 B,, A,,2 ^C, | D,2 A,, F,,2 E,, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z (F/G/) |
+w: ev-ery time a knot gives way, They tie _ an-oth-er line. _ I'd _
+V:2
+f2 d (^c/e/g)e | (f/e/c)A G2 c | d2 (e/f/) (e/^c/A)G | (F/A/d2) f2 e |
+V:3
+[D,F]DA [A,e]^cA | [F,c]FA [Ce]Gc | [B,d]BF [A,^c]GE | [D,d]AF DA,F, |
+V:4
+D,,2 D, ^C,2 A,, | F,,2 A,, C,2 E, | B,,2 G,, A,,2 ^C, | D,2 E, F,2 D, |
+V:1
+A2 A A2 F | G2 G G2 A | F2 E D2 G | (F3 E2) A, |
+w: built a bridge to bear the weight Of all the traf-fic then; _ But
+V:2
+c2 (d/e/) (f/e/d)c | (B/d/g2) (e/g/c')g | a2 f (g/f/d)B | d2 B (^c/e/g)e |
+V:3
+[F,A]CF [D,d]AF | [G,B]DG [Cc]EG | [D,d]AF [G,B]GD | [B,F]DB [A,^c]EA |
+V:4
+F,,2 G,, A,,2 F,, | G,,2 B,, C,2 E, | F,2 D, B,,2 G,, | B,,2 G,, A,,2 ^C, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z2 || "^Interlude   /   In imitation" z6 | z6 |
+w: when they found how well it worked, For ev-_ ery cart came ten. _
+V:2
+!mf!(f/d/A)F E2 A | (B/c/d)f e2 c | (d/f/a)(g/f/) e(^cA) | [Ad]3 A2 z || !mf!g(ed) e(^cd) | A2 (G/A/) (^c/e/g)e |
+V:3
+!mf![D,d]AF [A,e]A^c | [B,f]dB [Ce]Gc | [G,B]GD [A,^c]GE | [D,A]FD [D,F]2 z || !mp!z3 ged | e^cd [A,e]cA |
+V:4
+!mf!D,2 F, E,2 ^C, | B,,2 D, C,2 G,, | G,,2 B,, A,,2 ^C, | D,3 D,,2 z || !mp!D,,2 A,, ^C,2 E, | A,,2 D, ^C,2 A,, |
+V:1
+z6 | z6 | z6 | z6 | z6 | z3 z2 "^V. 5"^F ||
+w: A
+V:2
+(d/e/g)a g(ed) | e(^cd) (e/c/A)G | (E/G/A)G (E/D/E)G | A(^c/e/)g (a/g/e)c | !mp!(d/e/g/e/)d (^c/e/g/e/)c | (A3 A2) z ||
+V:3
+[D,d]AG [G,d]AG | [A,^c]EA ged | e^cd [G,d]GD | [A,E]GA [A,^c]EG | [D,A]DG [A,^c]EA | [A,e]^cG [A,E]2 z ||
+V:4
+G,,2 D, G,2 E, | ^C,2 A,, A,,2 C, | A,,2 D, G,,2 A,, | (^C,/E,/G,)E, (C,/A,,/G,,)E,, | D,,(G,,/A,,/)D, E,(^C,A,,) | E,,2 G,, A,,2 z ||
+%%newpage
+%%scale 0.60
+% Verse 5   /   I  ·  m. 165
+V:1
+[K:D] "^Verse 5   /   I" D2 A, D2 E | F2 B A2 F | G2 F (FE) D | E3-E z F |
+w: man who ran a cot-ton mill Had lost his ac-_ cess key; _ The
+V:2
+[K:D] z6 | z6 | z6 | z6 |
+V:3
+[K:D] !p![B,d]F(B/c/) [A,d]AF | [G,B]DB [D,A]FD | [E,B]G(B/A/) [F,A]FD | [G,E]A,C [A,E]CE |
+V:4
+[K:D] !mp!B,,2 C, (D,2 F,) | (E,/D,/B,,)G,, (A,,2 F,,) | (E,,F,,)G,, (A,,2 B,,) | C,(E,/D,/C,/B,,/) A,,2 C, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z F |
+w: wag-es of five hun-dred men Were locked a-way with me. _ I
+V:2
+!p!z2 A (df)a | (f3 e2) d | (B2 G) (A2 c) | d3- d2 z |
+V:3
+[B,F]DB [D,A]DF | [B,d]BF [F,A]DF | [E,B]G(B/d/) [A,e]cA | [D,f]A(d/e/) fdA |
+V:4
+D,2 (C,/B,,/) (A,,F,,)D,, | (B,,2 D,) (D,2 A,,) | (B,,/A,,/G,,)E,, (A,,/B,,/C,)E, | F,2 E, (D,2 C,) |
+V:1
+A2 A A2 F | B2 A A2 F | G2 F (FE) D | E3-E z F |
+w: knew a way to change the rules, But that would take _ till May; _ And
+V:2
+!mp!(A2 d) e2 c | (B2 d) f3- | f2 e (d3 | c2) B A2 G |
+V:3
+[F,A]Dd [A,e]cA | [G,d]BG [D,f]Ad | [E,B]GB [B,d]AF | [A,e]A(c/d/) e(cA) |
+V:4
+D,2 F, (E,/C,/A,,)G,, | (G,,/A,,/B,,)D, (F,2 D,) | E,2 (D,/C,/) (B,,2 D,) | (E,/D,/C,)B,, A,,2 G,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z2 || "^To chorus" z6 | z3 z2 A, ||
+w: so I broke the rules my-self To get the men their pay. _ The
+V:2
+(F2 A) (B2 d) | (d/e/f)A (d2 f) | (g3 e2 c) | A3 z3 || !p!(A3 G2) E | (D/E/G)A c2 z ||
+V:3
+[D,d]A(F/E/) [G,D]GB | [B,d]F(B/c/) [A,d]AF | [G,B]DG [A,c]GE | [D,d]AF DA,2 || [D,d]AG [A,e]cA | [G,d]A(D/E/) [A,E]2 z ||
+V:4
+(F,,2 A,,) (B,,2 G,,) | D,2 (C,/B,,/) (A,,2 F,,) | (G,,/A,,/B,,)D, (C,/B,,/A,,)G,, | F,,2 (E,,/F,,/) D,,2 z || G,(E,/D,/)A,, E,(C,A,,) | D,,2 G,, A,,2 z ||
+%%newpage
+%%scale 0.52
+% Chorus 5  ·  m. 183
+V:1
+[K:Dm] "^Chorus 5" D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z A, |
+w: world is made of chew-ing gum; The globe's _ held fast with twine. _ And
+V:2
+[K:Dm] !p!d3 (^c2 e) | f3 (e2 d) | (d2 B) (A2 G) | (F3 A2) z |
+V:3
+[K:Dm] !p![D,A]D(F/G/) [A,e]^cA | [B,d]FB [Cg]ec | [G,d]BG [A,e]^cA | [D,d]A(F/E/) DFA |
+V:4
+[K:Dm] !mp!(F,2 E,) (E,2 ^C,) | (D,/C,/B,,)F,, (G,,2 C,) | (B,,2 G,,) (A,,2 ^C,) | (D,/E,/F,)A, (G,/F,/E,)D, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z (F/G/) |
+w: ev-ery time a knot gives way, I tie _ an-oth-er line. _ I _
+V:2
+z6 | z6 | z6 | z6 |
+V:3
+[B,d]FB [A,^c]EG | [D,A]FA [Cc]EG | z6 | [D,F]AD FAd |
+V:4
+(D,2 B,,) (^C,2 E,) | D,2 (E,/F,/) (E,/C,/G,,)E,, | !p!G,,2 (A,,/B,,/) (^C,2 E,) | (F,/E,/D,)C, (B,,2 A,,) |
+V:1
+A2 A A2 F | G2 G G2 A | F2 E D2 G | (F3 E2) A, |
+w: took a man at his own word And let the mon-ey go; _ The
+V:2
+(f2 e) (d3 | e2 d) (c2 e) | (f2 a) (g2 d) | (d3 ^c2) A |
+V:3
+[F,c]A(c/d/) [D,f]dA | [B,d]BG [Ce]cG | [D,d]A(F/G/) [G,B]DG | [B,F]DB [A,e]^cA |
+V:4
+A,,2 C, D,(E,/F,/)A, | (G,/F,/D,)B,, (C,2 E,) | (F,2 D,) (B,,/C,/D,)G,, | (B,,/A,,/G,,)D, (E,2 ^C,) |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z2 ||
+w: men went home with what they'd earned, And no _ one cared to know. _
+V:2
+!pp!z3 (A2 ^c) | (d2 f) (e2 c) | B3 (A2 G) | F3 z3 ||
+V:3
+[D,d]AF [A,^c]AE | [B,d]BF [Ce]Gc | [G,d]B(G/F/) [A,E]G^c | [D,d]AF D2 z ||
+V:4
+D,2 A,, (A,,/B,,/^C,)E, | (F,/E,/D,)B,, (C,2 E,) | (D,/C,/B,,)G,, (A,,2 ^C,) | D,3 D,,2 z ||
+% Turn  ·  m. 199
+V:1
+"^Turn" z6 | z6 | z6 | z3 z2 "^V. 6"^F ||
+w: I
+V:2
+!p!A3- A2 G | (E2 G) (A2 ^c) | d3 (e2 g) | (a/g/e)^c A2 z ||
+V:3
+!mp![D,d]A(E/G/) [A,^c]AE | [G,A]GD [A,E]G^c | [D,A]D(G/A/) [A,^c]EA | [A,e]^cA [A,G]2 z ||
+V:4
+!mf!(G,E,D,) (E,^C,D,) | (^C,/D,/E,)A,, E,,2 G,, | A,,2 D, (^C,/A,,/G,,)E,, | A,,2 E, ^C,2 z ||
+%%newpage
+%%scale 0.60
+% Verse 6   /   I  ·  m. 203
+V:1
+[K:D] "^Verse 6   /   I" D2 A, D2 E | F2 B A2 F | G2 F (FE) D | E3-E z F |
+w: meant to take the patch-es off As soon as things _ got slow; _ But
+V:2
+[K:D] !p!f3- f2 e | d3- d2 A | B3 (A2 G) | (G3 F)E2 |
+V:3
+[K:D] !p![B,d]F(B/c/) [A,d]AF | [G,B]DB [D,A]FD | [E,B]G(B/A/) [F,A]FD | [G,E]A,C [A,E]CE |
+V:4
+[K:D] !mp!B,,2 C, (D,2 F,) | (E,/D,/B,,)G,, (A,,2 F,,) | (E,,F,,)G,, (A,,2 B,,) | C,(E,/D,/C,/B,,/) A,,2 C, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z F |
+w: ev-ery patch I'd put in place Had let the busi-ness grow. _ One
+V:2
+z2 A (df)a | (f3 e2) d | (B2 G) (A2 c) | d3- d2 z |
+V:3
+[B,F]DB [D,A]DF | [B,d]BF [F,A]DF | [E,B]G(B/d/) [A,e]cA | [D,f]A(d/e/) fdA |
+V:4
+D,2 (C,/B,,/) (A,,F,,)D,, | (B,,2 D,) (D,2 A,,) | (B,,/A,,/G,,)E,, (A,,/B,,/C,)E, | F,2 E, (D,2 C,) |
+V:1
+A2 A A2 F | B2 A A2 F | G2 F (FE) D | E3-E z F |
+w: day we lost a for-tune, too, to some young buc-_ ca-neer. _ We
+V:2
+(d2 f) (e/c/A)G | B2 (c/d/) (f3- | f2) e (d3 | c2) B A2 G |
+V:3
+[F,A]Dd [A,e]cA | [G,d]BG [D,f]Ad | [E,B]GB [B,d]AF | [A,e]A(c/d/) e(cA) |
+V:4
+D,2 F, (E,/C,/A,,)G,, | (G,,/A,,/B,,)D, (F,2 D,) | E,2 (D,/C,/) (B,,2 D,) | (E,/D,/C,)B,, A,,2 G,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z2 || "^To chorus" z6 | z3 z2 A, ||
+w: put it in the books and found It still a splen-did year. _ The
+V:2
+(F2 A) (B2 d) | (d/e/f)A (d2 f) | (g3 e2 c) | A3 z3 || !p!(A3 G2) E | (D/E/G)A c2 z ||
+V:3
+[D,d]A(F/E/) [G,D]GB | [B,d]F(B/c/) [A,d]AF | [G,B]DG [A,c]GE | [D,d]AF DA,2 || [D,d]AG [A,e]cA | [G,d]A(D/E/) [A,E]2 z ||
+V:4
+(F,,2 A,,) (B,,2 G,,) | D,2 (C,/B,,/) (A,,2 F,,) | (G,,/A,,/B,,)D, (C,/B,,/A,,)G,, | F,,2 (E,,/F,,/) D,,2 z || G,(E,/D,/)A,, E,(C,A,,) | D,,2 G,, A,,2 z ||
+%%newpage
+%%scale 0.52
+% Chorus 6  ·  m. 221
+V:1
+[K:Dm] "^Chorus 6" D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z A, |
+w: world is made of chew-ing gum; The globe's _ held fast with twine. _ And
+V:2
+[K:Dm] !p!d3 (^c2 e) | f3 (e2 d) | (d2 B) (A2 G) | (F3 A2) z |
+V:3
+[K:Dm] !p![D,A]D(F/G/) [A,e]^cA | [B,d]FB [Cg]ec | [G,d]BG [A,e]^cA | [D,d]A(F/E/) DFA |
+V:4
+[K:Dm] !mp!(F,2 E,) (E,2 ^C,) | (D,/C,/B,,)F,, (G,,2 C,) | (B,,2 G,,) (A,,2 ^C,) | (D,/E,/F,)A, (G,/F,/E,)D, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z (F/G/) |
+w: ev-ery time a knot gives way, I tie _ an-oth-er line. _ I _
+V:2
+B3 (A2 G) | (F2 A) (G2 E) | (G2 B) (A2 ^c) | d2 (e/f/) (a2 g) |
+V:3
+[B,d]FB [A,^c]EG | [D,A]FA [Cc]EG | [G,B]DG [A,E]A^c | [D,F]AD FAd |
+V:4
+(D,2 B,,) (^C,2 E,) | D,2 (E,/F,/) (E,/C,/G,,)E,, | G,,2 (A,,/B,,/) (^C,2 E,) | (F,/E,/D,)C, (B,,2 A,,) |
+V:1
+A2 A A2 F | G2 G G2 A | F2 E D2 G | (F3 E2) A, |
+w: used to curse the man who'd left A tan-gle in my way; _ But
+V:2
+(f2 e) (d3 | e2 d) (c2 e) | (f2 a) (g2 d) | (d3 ^c2) A |
+V:3
+[F,c]A(c/d/) [D,f]dA | [B,d]BG [Ce]cG | [D,d]A(F/G/) [G,B]DG | [B,F]DB [A,e]^cA |
+V:4
+A,,2 C, D,(E,/F,/)A, | (G,/F,/D,)B,, (C,2 E,) | (F,2 D,) (B,,/C,/D,)G,, | (B,,/A,,/G,,)D, (E,2 ^C,) |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z2 || "^Interlude   /   Fugato" z6 | z6 |
+w: now I know what he'd been told: It had _ to work that day. _
+V:2
+!pp!z3 (A2 ^c) | (d2 f) (e2 c) | B3 (A2 G) | F3 z3 || z6 | z6 |
+V:3
+[D,d]2 z [A,e]2 z | [B,d]2 z [Ce]2 z | [G,d]2 z [A,^c]2 z | [D,d]AF D2 z || z6 | !mp!ged e^cd |
+V:4
+D,2 A,, (A,,/B,,/^C,)E, | (F,/E,/D,)B,, (C,2 E,) | (D,/C,/B,,)G,, (A,,2 ^C,) | D,3 D,,2 z || !mp!G,E,D, E,^C,D, | A,,2 G,, A,,2 ^C, |
+V:1
+z6 | z6 | z6 | z6 | z6 | z3 z2 "^V. 7"^F ||
+w: We
+V:2
+!mf!ged e^cd | (a/g/e)^c A2 G | (E/G/A/^c/)d (e/g/a/g/)e | d(g/e/)d e(^c/d/)A | !f!(g/a/g/e/)d (e/g/e/^c/)A | (^c/e/g/a/)g e2 z ||
+V:3
+[D,A]DG [A,^c]EA | [A,e]^cA ged | e^cd [A,e]cA | [D,d]A [G,d]A [A,^c]A | [G,d]AG [A,e]^cG | [A,^c]EA [A,e]2 z ||
+V:4
+D,,2 G,, A,,2 ^C, | E,2 A,, D,2 E, | ^C,2 A,, E,,2 G,, | G,E,D, E,^C,D, | G,,2 D, ^C,2 A,, | E,2 G, A,2 z ||
+%%newpage
+%%scale 0.60
+% Verse 7   /   We  ·  m. 245
+V:1
+[K:D] "^Verse 7   /   We" D2 A, D2 E | F2 B A2 F | G2 F (FE) D | E3-E z F |
+w: taught the stones to think and speak And sent them out _ to trade; _ Be-
+V:2
+[K:D] z6 | !mp!(d/B/F)B A(d/c/B/A/) | (G/B/d)g (f/e/d)B | (c/e/g)A (f/e/d/c/)A |
+V:3
+[K:D] !mp![D,F]A [A,d]A [F,d]A | [B,d]F(B/c/) [A,f]dA | [G,g]dB [F,f]dA | [A,e]A [G,c]A [E,e]A |
+V:4
+[K:D] !mf!D,,2 F,, A,,2 F,, | B,,2 A,, F,,2 D,, | G,,2 B,, D,2 G,, | A,,2 (B,,/C,/) E,2 C, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z F |
+w: fore a man could eat his lunch A mil-lion deals were made. _ My
+V:2
+z(dA) z(fA) | z(bd) (a/f/d)A | B(d/g/)B A(c/e/)G | (F/A/d)(f/e/) (d/c/B)A |
+V:3
+[D,f]AD [F,A]DF | [B,d]BF [D,f]Ad | [E,g]eB [A,e]cA | [D,d]A [F,A]D [A,F]D |
+V:4
+D,2 C, A,,2 F,, | B,,2 D, D,2 F, | E,2 D, C,2 A,, | D,2 C, B,,2 A,, |
+V:1
+A2 A A2 F | B2 A A2 F | G2 F (FE) D | E3-E z F |
+w: seals could tell me who had signed, But not what moved _ the pen; _ And
+V:2
+[Ad]2 [Ae]2 [Af]2 | (d/f/b)g (a/f/d)c | (B/d/g)(f/e/) (d/A/F)A | (G/B/e)(d/c/) (B/A/G)E |
+V:3
+[F,A]DF [A,c]EA | [B,B]F [G,d]B [D,f]A | [E,g]BG [F,d]AF | [A,c]E(A/B/) (c/d/e)c |
+V:4
+D,,2 A,, C,2 E, | D,2 B,, A,,2 F,, | G,,2 B,, A,,2 D, | C,2 B,, A,,2 G,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z2 || "^To chorus" z6 | z3 z2 A, ||
+w: who would vouch for minds we'd made That weren't the minds of men? _ The
+V:2
+(F/D/F)A (d/f/a)f | (f/e/d/B/)A (A/d/f)A | (G/B/d/g/)b (a/g/e/c/)A | [Ad]3 z3 || !f!(g/e/d)g (e/c/d)A | (c/e/g/a/)g e2 z ||
+V:3
+[D,d]A [F,A]D [A,F]D | [B,d]FB [F,A]Dd | [E,B]G(B/d/) [A,e]cA | [D,f]Ad F2 z || [D,d]A [G,d]A [A,e]A | [A,e]cG [A,c]2 z ||
+V:4
+F,,2 A,, D,2 C, | B,,2 G,, F,,2 D,, | E,,2 G,, A,,2 C, | D,3 D,,2 z || D,2 G,, A,,2 C, | E,2 G, A,2 z ||
+%%newpage
+%%scale 0.52
+% Chorus 7  ·  m. 263
+V:1
+[K:Dm] "^Chorus 7" D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z A, |
+w: world is made of chew-ing gum; The globe's _ held fast with twine. _ And
+V:2
+[K:Dm] !mf!(A/d/f)A (^c/e/g)A | (B/d/f)B (G/c/e)G | zG(B/d/) zA(^c/e/) | (f/e/d)A (F/A/d)f |
+V:3
+[K:Dm] !mp![D,d]AF [A,e]^cA | [B,d]B [Cc]G [Ce]c | [G,B]DG [A,^c]GE | [D,F]A [F,A]d [A,d]A |
+V:4
+[K:Dm] !mf!D,,2 F,, A,,2 ^C, | D,2 B,, C,2 E, | G,,2 B,, A,,2 ^C, | D,2 E, F,2 E, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z (F/G/) |
+w: ev-ery time a knot gives way, We tie _ an-oth-er line. _ We _
+V:2
+a2 g2 e2 | z6 | z6 | !mf!d(A/F/)D (F/A/d)f |
+V:3
+[D,f]dA [A,e]^cG | [F,A]CF [Cc]EG | [B,d]F(B/d/) [A,e]^cA | [D,f]A(d/e/) f(dA) |
+V:4
+D,2 F, E,2 ^C, | A,,2 F,, G,,2 C, | B,,2 D, ^C,2 A,, | F,,2 A,, D,2 E, |
+V:1
+A2 A A2 F | G2 G G2 A | F2 E D2 G | (F3 E2) A, |
+w: made a thing to do our work And thought we'd soon be through; _ And
+V:2
+(a/f/c)A (d/f/a)f | (g/d/B)G (c/e/g)e | (d/f/a)f (g/d/B)G | zB(d/f/) e(^c/A/)G |
+V:3
+[F,c]F [A,c]F [D,d]F | [G,d]BG [Ce]cG | [D,f]dA [G,d]BG | [B,d]BF [A,e]^cA |
+V:4
+F,2 E, D,2 A,, | B,,2 G,, C,2 E, | D,2 F, G,2 D, | B,,2 G,, A,,2 ^C, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z2 ||
+w: now we've got a world of work We nev-_ er thought to do. _
+V:2
+F(A/d/)f E(A/^c/)e | (d/B/d)f (e/c/G)c | (d/B/G/B/)d (^c/e/g/e/)^c | [Ad]3 z3 ||
+V:3
+[D,d]A [A,d]E [A,^c]E | [G,B]DG [Cc]EG | [G,d]BG [A,e]^cA | [D,d]AF D2 z ||
+V:4
+D,2 F, E,2 ^C, | D,2 B,, C,2 E, | G,,2 B,, A,,2 ^C, | D,3 D,,2 z ||
+% Turn  ·  m. 279
+V:1
+"^Turn" z6 | z6 | z6 | z3 z2 "^V. 8"^F ||
+w: We
+V:2
+!f!zA(d/e/) g(ed) | e(^cd) (e/g/a)g | (d/e/g/a/)g (e/d/^c/A/)G | (A/^c/e/g/)a e2 z ||
+V:3
+!mf![D,d]A [G,d]A [A,e]A | [A,^c]GE [G,d]AG | [D,d]A(G/E/) [A,E]GA | [A,^c]EG [A,c]2 z ||
+V:4
+!mf!D,,2 G,, A,,2 ^C, | E,2 A,, G,,2 E,, | D,,2 G,, A,,2 ^C, | E,2 G, A,2 z ||
+%%newpage
+%%scale 0.60
+% Verse 8   /   We  ·  m. 283
+V:1
+[K:D] "^Verse 8   /   We" D2 A, D2 E | F2 B A2 F | G2 F (FE) D | E3-E z F |
+w: bade a new ma-chine ship freight; It bought a ship _ in-stead! _ We
+V:2
+[K:D] !mf!zA(d/e/) f(Ae) | (d/B/F)B A(d/c/B/A/) | z6 | (c/e/g)A (f/e/d/c/)A |
+V:3
+[K:D] !mf![D,F]A [A,d]A [F,d]A | [B,d]F(B/c/) [A,f]dA | [G,g]dB [F,f]dA | z6 |
+V:4
+[K:D] !mf!D,,2 F,, A,,2 F,, | B,,2 A,, F,,2 D,, | G,,2 B,, D,2 G,, | .A,,2 z z3 |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z F |
+w: sold the ship and booked the loss; We still came out a-head. _ For
+V:2
+!f!z(dA) z(fA) | z(bd) (a/f/d)A | B(d/g/)B A(c/e/)G | (F/A/d)(f/e/) (d/c/B)A |
+V:3
+[D,f]AD [F,A]DF | [B,d]BF [D,f]Ad | [E,g]eB [A,e]cA | [D,d]A [F,A]D [A,F]D |
+V:4
+D,2 C, A,,2 F,, | B,,2 D, D,2 F, | E,2 D, C,2 A,, | D,2 C, B,,2 A,, |
+V:1
+A2 A A2 F | B2 A A2 F | G2 F (FE) D | E3-E z F |
+w: ev-ery fool-ish deal they made, A thou-sand more _ went right; _ And
+V:2
+[Ad]2 [Ae]2 [Af]2 | (d/f/b)g (a/f/d)c | (B/d/g)(f/e/) (d/A/F)A | (G/B/e)(d/c/) (B/A/G)E |
+V:3
+[F,A]DF [A,c]EA | [B,B]F [G,d]B [D,f]A | [E,g]BG [F,d]AF | [A,c]E(A/B/) (c/d/e)c |
+V:4
+D,,2 A,, C,2 E, | D,2 B,, A,,2 F,, | G,,2 B,, A,,2 D, | C,2 B,, A,,2 G,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z2 || "^To chorus" z6 | z3 z2 A, ||
+w: work that used to take a week Was done be-fore first light. _ The
+V:2
+(F/D/F)A (d/f/a)f | (f/e/d/B/)A (A/d/f)A | (G/B/d/g/)b (a/g/e/c/)A | [Ad]3 z3 || !f!(g/e/d)g (e/c/d)A | (c/e/g/a/)g e2 z ||
+V:3
+[D,d]A [F,A]D [A,F]D | [B,d]FB [F,A]Dd | [E,B]G(B/d/) [A,e]cA | [D,f]Ad F2 z || [D,d]A [G,d]A [A,e]A | [A,e]cG [A,c]2 z ||
+V:4
+F,,2 A,, D,2 C, | B,,2 G,, F,,2 D,, | E,,2 G,, A,,2 C, | D,3 D,,2 z || D,2 G,, A,,2 C, | E,2 G, A,2 z ||
+%%newpage
+%%scale 0.52
+% Chorus 8  ·  m. 301
+V:1
+[K:Dm] "^Chorus 8" D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z A, |
+w: world is made of chew-ing gum; The globe's _ held fast with twine. _ And
+V:2
+[K:Dm] !mf!(A/d/f)A (^c/e/g)A | (B/d/f)B (G/c/e)G | zG(B/d/) zA(^c/e/) | (f/e/d)A (F/A/d)f |
+V:3
+[K:Dm] !mf![D,d]AF [A,e]^cA | [B,d]B [Cc]G [Ce]c | [G,B]DG [A,^c]GE | [D,F]A [F,A]d [A,d]A |
+V:4
+[K:Dm] !mf!D,,2 F,, A,,2 ^C, | D,2 B,, C,2 E, | G,,2 B,, A,,2 ^C, | D,2 E, F,2 E, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z (F/G/) |
+w: ev-ery time a knot gives way, We tie _ an-oth-er line. _ There's _
+V:2
+a2 g2 e2 | (f/e/d/c/)A (G/c/e)g | (f/d/B)G (E/G/A)^c | d(A/F/)D (F/A/d)f |
+V:3
+[D,f]dA [A,e]^cG | [F,A]CF [Cc]EG | [B,d]F(B/d/) [A,e]^cA | [D,f]A(d/e/) f(dA) |
+V:4
+D,2 F, E,2 ^C, | A,,2 F,, G,,2 C, | B,,2 D, ^C,2 A,, | F,,2 A,, D,2 E, |
+V:1
+A2 A A2 F | G2 G G2 A | F2 E D2 G | (F3 E2) A, |
+w: al-ways some-thing go-ing wrong, There's al-ways much to do; _ But
+V:2
+(a/f/c)A (d/f/a)f | (g/d/B)G (c/e/g)e | (d/f/a)f (g/d/B)G | zB(d/f/) e(^c/A/)G |
+V:3
+[F,c]F [A,c]F [D,d]F | [G,d]BG [Ce]cG | [D,f]dA [G,d]BG | [B,d]BF [A,e]^cA |
+V:4
+F,2 E, D,2 A,, | B,,2 G,, C,2 E, | D,2 F, G,2 D, | B,,2 G,, A,,2 ^C, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z2 ||
+w: most of what we built last year Is there _ to build on, too. _
+V:2
+!f!F(A/d/)f E(A/^c/)e | (d/B/d)f (e/c/G)c | (d/B/G/B/)d (^c/e/g/e/)^c | (d/f/a/g/)f (e/d/A)D ||
+V:3
+[D,d]A [A,d]E [A,^c]E | [G,B]DG [Cc]EG | [G,d]BG [A,e]^cA | [D,d]AF D2 z ||
+V:4
+D,2 F, E,2 ^C, | D,2 B,, C,2 E, | G,,2 B,, A,,2 ^C, | D,3 D,,2 z ||
+% Turn  ·  m. 317
+V:1
+"^Turn" z6 | z6 | z6 | z3 z2 "^V. 9"^F ||
+w: A
+V:2
+!f!zA(d/e/) g(ed) | e(^cd) (e/g/a)g | (d/e/g/a/)g (e/d/^c/A/)G | (A/^c/e/g/)a e2 z ||
+V:3
+!mf![D,d]A [G,d]A [A,e]A | [A,^c]GE [G,d]AG | [D,d]A(G/E/) [A,E]GA | [A,^c]EG [A,c]2 z ||
+V:4
+!mf!D,,2 G,, A,,2 ^C, | E,2 A,, G,,2 E,, | D,,2 G,, A,,2 ^C, | E,2 G, A,2 z ||
+%%newpage
+%%scale 0.60
+% Verse 9   /   We  ·  m. 321
+V:1
+[K:D] "^Verse 9   /   We" D2 A, D2 E | F2 B A2 F | G2 F (FE) D | E3-E z F |
+w: young man came to see me once And showed me what _ he'd found; _ He
+V:2
+[K:D] z6 | z6 | z6 | z6 |
+V:3
+[K:D] !mp![D,F]A [A,d]A [F,d]A | [B,d]F(B/c/) [A,f]dA | [G,g]dB [F,f]dA | [A,e]A [G,c]A [E,e]A |
+V:4
+[K:D] !mp!D,,2 F,, A,,2 F,, | B,,2 A,, F,,2 D,, | G,,2 B,, D,2 G,, | A,,2 (B,,/C,/) E,2 C, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z F |
+w: said the whole af-fair was built On ver-y shak-y ground. _ He
+V:2
+!mp!z(dA) z(fA) | z(bd) (a/f/d)A | B(d/g/)B A(c/e/)G | (F/A/d)(f/e/) (d/c/B)A |
+V:3
+[D,f]AD [F,A]DF | [B,d]BF [D,f]Ad | [E,g]eB [A,e]cA | [D,d]A [F,A]D [A,F]D |
+V:4
+D,2 C, A,,2 F,, | B,,2 D, D,2 F, | E,2 D, C,2 A,, | D,2 C, B,,2 A,, |
+V:1
+A2 A A2 F | B2 A A2 F | G2 F (FE) D | E3-E z F |
+w: seemed a shift-y sort of lad, With lit-tle cash _ to spare; _ But
+V:2
+[Ad]2 [Ae]2 [Af]2 | (d/f/b)g (a/f/d)c | (B/d/g)(f/e/) (d/A/F)A | (G/B/e)(d/c/) (B/A/G)E |
+V:3
+[F,A]DF [A,c]EA | [B,B]F [G,d]B [D,f]A | [E,g]BG [F,d]AF | [A,c]E(A/B/) (c/d/e)c |
+V:4
+D,,2 A,, C,2 E, | D,2 B,, A,,2 F,, | G,,2 B,, A,,2 D, | C,2 B,, A,,2 G,, |
+V:1
+D2 A, D2 E | F2 B A2 F | G2 F F2 E | D3-D z2 || "^To chorus" z6 | z3 z2 A, ||
+w: sound his scheme, I wrote a check To buy his desk and chair. _ The
+V:2
+F2 A d2 c | (d/f/a) (f/e/) (f/e/d)c | B(g/f/e/d/) c2 (B/c/) | [Ad]3 z3 || !f!(g/e/d)g (e/c/d)A | (c/e/g/a/)g e2 z ||
+V:3
+[D,A]DF [F,d]AF | [B,d]BF [F,d]AF | [E,G]BD [A,E]Ac | [D,f]dA FD2 || [D,d]A [G,d]A [A,e]A | [A,e]cG [A,c]2 z ||
+V:4
+D,,2 A,, F,,2 E,, | B,,2 D, A,,2 F,, | E,,2 G,, A,,2 C, | D,3 D,,2 z || D,2 G,, A,,2 C, | E,2 G, A,2 z ||
+%%newpage
+%%scale 0.52
+% Chorus 9  ·  m. 339
+V:1
+[K:Dm] "^Chorus 9" D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z A, |
+w: world is made of chew-ing gum; The globe's _ held fast with twine. _ And
+V:2
+[K:Dm] z6 | z6 | z6 | z6 |
+V:3
+[K:Dm] !p![D,FA]3 [A,E^c]3 | [B,Fd]3 [CEG]3 | [G,DG]3 [A,E^c]3 | [D,DA]3 A2 z |
+V:4
+[K:Dm] z6 | z6 | !p!G,,2 B,, A,,2 ^C, | D,2 E, F,2 E, |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z (F/G/) |
+w: ev-ery time a knot gives way, We tie _ an-oth-er line. _ I'll _
+V:2
+!mp!a2 g2 e2 | (f/e/d/c/)A (G/c/e)g | (f/d/B)G (E/G/A)^c | d(A/F/)D (F/A/d)f |
+V:3
+[D,f]dA [A,e]^cG | [F,A]CF [Cc]EG | [B,d]F(B/d/) [A,e]^cA | [D,f]A(d/e/) f(dA) |
+V:4
+D,2 F, E,2 ^C, | A,,2 F,, G,,2 C, | B,,2 D, ^C,2 A,, | F,,2 A,, D,2 E, |
+V:1
+A2 A A2 F | G2 G G2 A | F2 E D2 G | (F3 E2) A, |
+w: nev-er see the things they build From what we leave be-hind; _ I'll
+V:2
+(f2 e) d3 | (B2 d) c3 | (A2 F) (G2 B) | (d3 ^c2) z |
+V:3
+[F,c]F [A,c]F [D,d]F | [G,d]BG [Ce]cG | [D,f]dA [G,d]BG | [B,d]BF [A,e]^cA |
+V:4
+F,,3 D,,3 | G,,3 C,3 | D,3 G,,3 | B,,3 A,,2 z |
+V:1
+D2 D ^C2 A, | F2 F E2 G | (F3/2E/)D E2 ^C | D3-D z2 || "^Coda" z6 | z6 |
+w: leave a lit-tle on the spool For young-_ er hands to find. _
+V:2
+z6 | z6 | z6 | z6 || !mp!(a/f/d)A (g/e/^c)A | (d/f/a)g (e/d/c)A |
+V:3
+[D,d]A [A,d]E [A,^c]E | [G,B]DG [Cc]EG | z6 | z6 || !mp![D,f]Ad [A,e]^cA | [B,d]FB [Ce]cG |
+V:4
+!pp!D,2 F, E,2 ^C, | D,2 B,, C,2 E, | G,,3 A,,2 ^C, | D,3 D,,2 z || !mp!D,2 F, E,2 ^C, | D,2 B,, C,2 E, |
+V:1
+z6 | z6 | z6 | z6 | z6 | z6 |]
+V:2
+!p!g(ed) e(^cd) | A2 (G/E/) D3 | !p!z3 A2 G | (E3 D2) z | !pp![DA]3- [DA]3- | [DA]6 |]
+V:3
+[D,d]AG [A,e]^cA | [G,d]AD [D,A]2 z | !p!ged e^cd | [A,E]A^c [D,d]2 z | [D,DA]3 z3 | z6 |]
+V:4
+D,2 A,, ^C,2 E, | G,,2 A,, D,,3 | !p!D,3 A,,2 G,, | A,,2 ^C, D,2 z | !pp!G,,E,,D,, E,,^C,,D,,- | D,,6 |]

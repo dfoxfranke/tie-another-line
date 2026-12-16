@@ -1,0 +1,4 @@
+interface:
+  display_name: "ABC Performance"
+  short_description: "Audition scored music through Suno and check it against the ABC"
+  default_prompt: "Use $abc-performance to prepare a short audition of my ABC score and check the takes against the written parts."
